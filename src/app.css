@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-main: var(--bg-main);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-sidebar: var(--bg-sidebar);
+  --color-bg-accent: var(--bg-accent);
+  --color-border-main: var(--border-main);
+  --color-text-main: var(--text-main);
+  --color-text-muted: var(--text-muted);
+  --color-text-inverse: var(--text-inverse);
+  --color-brand-primary: var(--primary);
+  --color-brand-primary-hover: var(--primary-hover);
+  --color-brand-surface: var(--primary-surface);
+  --color-brand-error: var(--error);
+  --color-brand-error-surface: var(--error-surface);
+  --color-brand-error-hover: var(--error-hover);
+  --color-hover-main: var(--hover-main);
+}
+
+@layer base {
+  :root {
+    --bg-main: var(--color-white);
+    --bg-surface: var(--color-gray-50);
+    --bg-sidebar: var(--color-gray-100);
+    --bg-accent: var(--color-gray-100);
+    --border-main: var(--color-gray-200);
+    --text-main: var(--color-gray-900);
+    --text-muted: var(--color-gray-500);
+    --text-inverse: var(--color-white);
+
+    --primary: var(--color-rose-600);
+    --primary-hover: var(--color-rose-700);
+    --primary-surface: var(--color-rose-50);
+
+    --error: var(--color-red-600);
+    --error-surface: var(--color-red-50);
+    --error-hover: var(--color-red-700);
+
+    --hover-main: rgba(0, 0, 0, 0.04);
+
+    font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg-main: var(--color-gray-950);
+      --bg-surface: var(--color-gray-900);
+      --bg-sidebar: var(--color-gray-900);
+      --bg-accent: var(--color-gray-800);
+      --border-main: var(--color-gray-800);
+      --text-main: var(--color-gray-100);
+      --text-muted: var(--color-gray-400);
+      --text-inverse: var(--color-white);
+
+      --primary: var(--color-rose-500);
+      --primary-hover: var(--color-rose-600);
+      --primary-surface: rgba(16, 185, 129, 0.1);
+
+      --error: var(--color-red-500);
+      --error-surface: rgba(239, 68, 68, 0.1);
+      --error-hover: var(--color-red-600);
+
+      --hover-main: rgba(255, 255, 255, 0.06);
+    }
+  }
+}
